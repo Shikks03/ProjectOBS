@@ -1,0 +1,173 @@
+[
+  {
+    "id": 1,
+    "title": "The Great Gatsby",
+    "author": "F. Scott Fitzgerald",
+    "price": 550,
+    "description": "A classic American novel about the Jazz Age.",
+    "image": "📗",
+    "category": "Classic"
+  },
+  {
+    "id": 2,
+    "title": "To Kill a Mockingbird",
+    "author": "Harper Lee",
+    "price": 650,
+    "description": "A gripping tale of racial injustice and childhood innocence.",
+    "image": "📗",
+    "category": "Classic"
+  },
+  {
+    "id": 3,
+    "title": "1984",
+    "author": "George Orwell",
+    "price": 600,
+    "description": "A dystopian social science fiction novel.",
+    "image": "📕",
+    "category": "Science Fiction"
+  },
+  {
+    "id": 4,
+    "title": "Pride and Prejudice",
+    "author": "Jane Austen",
+    "price": 520,
+    "description": "A romantic novel of manners and marriage.",
+    "image": "📕",
+    "category": "Romance"
+  },
+  {
+    "id": 5,
+    "title": "The Catcher in the Rye",
+    "author": "J.D. Salinger",
+    "price": 500,
+    "category": "Classic",
+    "description": "A story of teenage rebellion and alienation.",
+    "image": "📗"
+  },
+  {
+    "id": 6,
+    "title": "Brave New World",
+    "author": "Aldous Huxley",
+    "price": 620,
+    "description": "A dystopian novel exploring themes of control and happiness.",
+    "image": "📘",
+    "category": "Science Fiction"
+  },
+  {
+    "id": 7,
+    "title": "The Hobbit",
+    "author": "J.R.R. Tolkien",
+    "price": 700,
+    "description": "An adventure fantasy novel set in Middle-earth.",
+    "image": "📕",
+    "category": "Fantasy"
+  },
+  {
+    "id": 8,
+    "title": "Jane Eyre",
+    "author": "Charlotte Brontë",
+    "price": 580,
+    "description": "A gothic romance novel following an orphaned governess.",
+    "image": "📗",
+    "category": "Romance"
+  },
+  {
+    "id": 9,
+    "title": "Wuthering Heights",
+    "author": "Emily Brontë",
+    "price": 560,
+    "description": "A dark, passionate tale of love and revenge on the Yorkshire moors.",
+    "image": "📕",
+    "category": "Romance"
+  },
+  {
+    "id": 10,
+    "title": "The Lord of the Rings",
+    "author": "J.R.R. Tolkien",
+    "price": 950,
+    "description": "An epic fantasy trilogy of magic, adventure, and heroism.",
+    "image": "📘",
+    "category": "Fantasy"
+  },
+  {
+    "id": 11,
+    "title": "Moby Dick",
+    "author": "Herman Melville",
+    "price": 640,
+    "description": "An adventure novel about the obsessive hunt for a white whale.",
+    "image": "📗",
+    "category": "Adventure"
+  },
+  {
+    "id": 12,
+    "title": "The Chronicles of Narnia",
+    "author": "C.S. Lewis",
+    "price": 750,
+    "description": "A fantasy series about magical worlds and epic battles.",
+    "image": "📕",
+    "category": "Fantasy"
+  },
+  {
+    "id": 13,
+    "title": "Harry Potter and the Sorcerer's Stone",
+    "author": "J.K. Rowling",
+    "price": 720,
+    "description": "The beginning of a magical journey at Hogwarts School.",
+    "image": "📘",
+    "category": "Fantasy"
+  },
+  {
+    "id": 14,
+    "title": "The Picture of Dorian Gray",
+    "author": "Oscar Wilde",
+    "price": 510,
+    "description": "A philosophical novel about beauty, morality, and corruption.",
+    "image": "📗",
+    "category": "Classic"
+  },
+  {
+    "id": 15,
+    "title": "Anna Karenina",
+    "author": "Leo Tolstoy",
+    "price": 850,
+    "description": "A epic novel exploring love, marriage, and society in 19th century Russia.",
+    "image": "📕",
+    "category": "Romance"
+  },
+  {
+    "id": 16,
+    "title": "The Odyssey",
+    "author": "Homer",
+    "price": 680,
+    "description": "An ancient epic poem of adventure and the hero's journey home.",
+    "image": "📘",
+    "category": "Adventure"
+  },
+  {
+    "id": 17,
+    "title": "Crime and Punishment",
+    "author": "Fyodor Dostoevsky",
+    "price": 820,
+    "description": "A psychological novel exploring guilt, morality, and redemption.",
+    "image": "📗",
+    "category": "Classic"
+  },
+  {
+    "id": 18,
+    "title": "The Great Expectations",
+    "author": "Charles Dickens",
+    "price": 630,
+    "description": "A coming-of-age story about ambition and social class.",
+    "image": "📕",
+    "category": "Classic"
+  },
+  {
+    "id": 19,
+    "title": "Shikkari Pogi",
+    "author": "Shikkari Pogi",
+    "price": 1000,
+    "category": "Classic",
+    "description": "Pogi si Shikkari",
+    "image": "📗"
+  }
+]
