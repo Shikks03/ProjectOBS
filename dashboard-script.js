@@ -21,14 +21,12 @@ window.addEventListener('load', () => {
         document.getElementById('adminNavItem').style.display = 'block';
     }
 
-    // Load bookings from server
     loadBookings(user.id);
     loadTransactions(user.id);
     updateStats();
     loadBooks();
     loadAdminBooks();
     
-    // Load cart from localStorage
     loadCart();
     displayCart();
 });
@@ -159,13 +157,10 @@ function getBookingStatus(bookingDate) {
 
 // Update dashboard statistics
 function updateStats() {
-    // Calculate books in cart
     const booksInCartCount = cart.reduce((total, item) => total + item.quantity, 0);
     
-    // Calculate completed transactions
     const completedTransactionsCount = userTransactions.length;
     
-    // Calculate total books bought
     const totalBooksBought = userTransactions.reduce((total, transaction) => {
         return total + transaction.items.reduce((sum, item) => sum + item.quantity, 0);
     }, 0);
@@ -207,14 +202,11 @@ function handleCreateBooking(event) {
     .then(response => response.json())
     .then(data => {
         if (data.success) {
-            // Reset form
             document.getElementById('bookingForm').reset();
             document.getElementById('bookingError').textContent = '';
 
-            // Show success message
             alert('Booking created successfully!');
             
-            // Reload bookings
             loadBookings(currentUser.id);
             updateStats();
             showSection('bookings');
@@ -233,7 +225,6 @@ function deleteBooking(index) {
     if (confirm('Are you sure you want to cancel this booking?')) {
         const booking = bookings[index];
         
-        // Send delete request to server
         fetch(`http://localhost:3000/api/bookings/${booking.id}`, {
             method: 'DELETE'
         })
@@ -251,35 +242,29 @@ function deleteBooking(index) {
 
 // Show/hide sections
 function showSection(sectionId) {
-    // Hide all sections
     const sections = document.querySelectorAll('.section');
     sections.forEach(section => {
         section.style.display = 'none';
     });
 
-    // Remove active class from all nav items
     const navItems = document.querySelectorAll('.nav-menu a');
     navItems.forEach(item => {
         item.classList.remove('active');
     });
 
-    // Show selected section
     const selectedSection = document.getElementById(sectionId);
     if (selectedSection) {
         selectedSection.style.display = 'block';
     }
 
-    // Add active class to clicked nav item
     event.target.classList.add('active');
 }
 
 // Logout function
 function logout() {
     if (confirm('Are you sure you want to logout?')) {
-        // Clear user data from localStorage
         localStorage.removeItem('currentUser');
 
-        // Redirect to login page
         window.location.href = 'index.html';
     }
 }
@@ -347,7 +332,6 @@ function filterBooks() {
 function filterByCategory(category) {
     selectedCategory = category;
     
-    // Reset all category buttons to default style
     const categoryBtns = document.querySelectorAll('.category-btn');
     categoryBtns.forEach(btn => {
         btn.style.borderColor = '#ddd';
@@ -355,7 +339,6 @@ function filterByCategory(category) {
         btn.style.color = '#333';
     });
     
-    // Highlight the selected category button
     categoryBtns.forEach(btn => {
         const btnText = btn.textContent.trim();
         let isMatch = false;
@@ -386,7 +369,6 @@ function filterByCategory(category) {
 
 // Add book to cart
 function addToCart(bookId, title, price) {
-    // Check if book already in cart
     const existingItem = cart.find(item => item.id === bookId);
     
     if (existingItem) {
@@ -540,7 +522,6 @@ function checkout() {
     const vat = subtotal * 0.18;
     const total = subtotal + vat;
     
-    // Store subtotal and total for use in submitCheckout
     document.getElementById('checkoutSubtotal').textContent = subtotal.toFixed(2);
     document.getElementById('checkoutVAT').textContent = vat.toFixed(2);
     document.getElementById('checkoutTotal').textContent = total.toFixed(2);
@@ -589,11 +570,9 @@ function submitCheckout(event) {
         if (data.success) {
             alert(`Order placed successfully!\nSubtotal: ₱${subtotal.toFixed(2)}\nVAT (18%): ₱${vat.toFixed(2)}\nTotal: ₱${total.toFixed(2)}\nDelivery Address: ${deliveryAddress}\nPayment Method: ${paymentMethod}\n\nThank you for your purchase!`);
             
-            // Clear form
             document.getElementById('checkoutForm').reset();
             closeCheckoutModal();
             
-            // Clear cart
             cart = [];
             saveCart();
             displayCart();

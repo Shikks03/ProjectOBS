@@ -8,7 +8,6 @@
 </head>
 <body>
     <div class="dashboard-container">
-        <!-- Sidebar -->
         <aside class="sidebar">
             <div class="sidebar-header">
                 <h2>Booking System</h2>
@@ -27,9 +26,7 @@
             <button class="logout-btn" onclick="logout()">LOGOUT</button>
         </aside>
 
-        <!-- Main Content -->
         <main class="main-content">
-            <!-- Top Bar -->
             <div class="top-bar">
                 <h1 class="welcome-text" id="welcomeText">Welcome back!</h1>
                 <div class="user-info">
@@ -37,7 +34,6 @@
                 </div>
             </div>
 
-            <!-- Home Section -->
             <section id="home" class="section">
                 <h2 class="section-title">Dashboard Overview</h2>
                 
@@ -73,7 +69,6 @@
                 </div>
             </section>
 
-            <!-- Books Section -->
             <section id="books" class="section hidden">
                 <h2 class="section-title">Books Store</h2>
                 
@@ -103,12 +98,10 @@
                 </div>
             </section>
 
-            <!-- Cart Section -->
             <section id="cart" class="section hidden">
                 <h2 class="section-title">Shopping Cart & Order History</h2>
                 
                 <div class="two-col-grid">
-                    <!-- Cart Section -->
                     <div>
                         <h3 class="section-subtitle">Shopping Cart</h3>
                         <div id="cartContainer" class="panel">
@@ -123,7 +116,6 @@
                         </div>
                     </div>
 
-                    <!-- Order History Section -->
                     <div>
                         <h3 class="section-subtitle">Order History</h3>
                         <div id="orderHistoryContainer" class="panel panel-scrollable">
@@ -133,7 +125,6 @@
                 </div>
             </section>
 
-            <!-- Admin Section -->
             <section id="admin" class="section hidden">
                 <h2 class="section-title">Book Management</h2>
 
@@ -164,7 +155,6 @@
         </main>
     </div>
 
-    <!-- Add/Edit Book Modal -->
     <div id="bookModal" class="modal">
         <div class="modal-dialog">
             <h2 id="bookModalTitle" class="modal-title">Add New Book</h2>
@@ -217,13 +207,11 @@
         </div>
     </div>
 
-    <!-- Checkout Modal -->
     <div id="checkoutModal" class="modal">
             <div class="modal-dialog">
             <h2 class="modal-title">Checkout</h2>
             
             <form id="checkoutForm" onsubmit="submitCheckout(event)">
-                <!-- Delivery Destination -->
                 <div class="mb-20">
                     <label class="form-label">Delivery Destination</label>
                     <input 
@@ -235,7 +223,6 @@
                     >
                 </div>
 
-                <!-- Payment Method -->
                 <div class="mb-20">
                     <label class="form-label">Payment Method</label>
                     <div style="display: flex; flex-direction: column; gap: 10px;">
@@ -258,7 +245,6 @@
                     </div>
                 </div>
 
-                <!-- Order Summary -->
                 <div class="panel mb-20">
                     <div class="flex-between mb-8">
                         <p class="summary-label">Subtotal:</p>
@@ -274,7 +260,6 @@
                     </div>
                 </div>
 
-                <!-- Buttons -->
                 <div class="form-actions">
                     <button type="button" onclick="closeCheckoutModal()" class="btn-outline">Cancel</button>
                     <button type="submit" class="btn-primary">Complete Purchase</button>
