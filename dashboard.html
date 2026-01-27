@@ -17,14 +17,14 @@
 
             <nav>
                 <ul class="nav-menu">
-                    <li><a href="#" class="active" onclick="showSection('home')"><span>🏠</span> Home</a></li>
-                    <li><a href="#" onclick="showSection('books')"><span>📚</span> Books</a></li>
-                    <li><a href="#" onclick="showSection('cart')"><span>🛒</span> Cart</a></li>
-                    <li id="adminNavItem" class="hidden"><a href="#" onclick="showSection('admin')"><span>⚙️</span> Admin</a></li>
+                    <li><a href="#" class="active" onclick="showSection('home')">HOME</a></li>
+                    <li><a href="#" onclick="showSection('books')">BOOKS</a></li>
+                    <li><a href="#" onclick="showSection('cart')">CART</a></li>
+                    <li id="adminNavItem" class="hidden"><a href="#" onclick="showSection('admin')">ADMIN</a></li>
                 </ul>
             </nav>
 
-            <button class="logout-btn" onclick="logout()">Logout</button>
+            <button class="logout-btn" onclick="logout()">LOGOUT</button>
         </aside>
 
         <!-- Main Content -->
@@ -59,13 +59,13 @@
                 <h2 class="section-title mt-30">Quick Actions</h2>
                 <div class="dashboard-grid">
                     <div class="card">
-                        <h3>📚 Book Section</h3>
+                        <h3>Book Section</h3>
                         <p>Browse the books, or search the books you want to find.</p>
                         <button class="card-button" onclick="showSection('books')">Go to the book section.</button>
                     </div>
 
                     <div class="card">
-                        <h3>🛒 View Cart</h3>
+                        <h3>View Cart</h3>
                         <p>View your cart. Increase or decrease the number of books you ordered.</p>
                         <button class="card-button" onclick="showSection('cart')">View Cart</button>
                     </div>
@@ -75,7 +75,7 @@
 
             <!-- Books Section -->
             <section id="books" class="section hidden">
-                <h2 class="section-title">📚 Books Store</h2>
+                <h2 class="section-title">Books Store</h2>
                 
                 <div class="mb-20">
                     <div class="form-group mb-15">
@@ -105,7 +105,7 @@
 
             <!-- Cart Section -->
             <section id="cart" class="section hidden">
-                <h2 class="section-title">🛒 Shopping Cart & Order History</h2>
+                <h2 class="section-title">Shopping Cart & Order History</h2>
                 
                 <div class="two-col-grid">
                     <!-- Cart Section -->
@@ -135,7 +135,7 @@
 
             <!-- Admin Section -->
             <section id="admin" class="section hidden">
-                <h2 class="section-title">⚙️ Book Management</h2>
+                <h2 class="section-title">Book Management</h2>
 
                 <div class="mb-20">
                     <button onclick="openAddBookModal()" class="primary-btn">+ Add New Book</button>
@@ -241,19 +241,19 @@
                     <div style="display: flex; flex-direction: column; gap: 10px;">
                         <label style="display: flex; align-items: center; cursor: pointer;">
                             <input type="radio" name="paymentMethod" value="Cash" required class="mr-8">
-                            <span>💵 Cash on Delivery</span>
+                            <span>Cash on Delivery</span>
                         </label>
                         <label style="display: flex; align-items: center; cursor: pointer;">
                             <input type="radio" name="paymentMethod" value="Gcash" class="mr-8">
-                            <span>📱 Gcash</span>
+                            <span>Gcash</span>
                         </label>
                         <label style="display: flex; align-items: center; cursor: pointer;">
                             <input type="radio" name="paymentMethod" value="Debit" class="mr-8">
-                            <span>💳 Debit Card</span>
+                            <span>Debit Card</span>
                         </label>
                         <label style="display: flex; align-items: center; cursor: pointer;">
                             <input type="radio" name="paymentMethod" value="Credit" class="mr-8">
-                            <span>💳 Credit Card</span>
+                            <span>Credit Card</span>
                         </label>
                     </div>
                 </div>

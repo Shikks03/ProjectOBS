@@ -160,14 +160,5 @@
     "description": "A coming-of-age story about ambition and social class.",
     "image": "📕",
     "category": "Classic"
-  },
-  {
-    "id": 19,
-    "title": "Shikkari Pogi",
-    "author": "Shikkari Pogi",
-    "price": 1000,
-    "category": "Classic",
-    "description": "Pogi si Shikkari",
-    "image": "📗"
   }
 ]

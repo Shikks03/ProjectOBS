@@ -34,5 +34,14 @@
     "password": "admin123",
     "createdAt": "2026-01-18T04:59:40.863Z",
     "isAdmin": false
+  },
+  {
+    "id": 1769508876799,
+    "fullName": "arraza1192@gmail.com",
+    "email": "arraza1192@gmail.com@OBS.com",
+    "username": "jayarraza",
+    "password": "johnbenedicttuyay",
+    "isAdmin": false,
+    "createdAt": "2026-01-27T10:14:36.799Z"
   }
 ]
